@@ -1,0 +1,8 @@
+[
+  {"month": "Ocak", "sales": 1200, "profit": 400, "expenses": 800},
+  {"month": "Şubat", "sales": 1900, "profit": 600, "expenses": 1300},
+  {"month": "Mart", "sales": 1500, "profit": 500, "expenses": 1000},
+  {"month": "Nisan", "sales": 2100, "profit": 700, "expenses": 1400},
+  {"month": "Mayıs", "sales": 1800, "profit": 550, "expenses": 1250},
+  {"month": "Haziran", "sales": 2300, "profit": 850, "expenses": 1450}
+]
